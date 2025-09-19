@@ -1,0 +1,29 @@
+$ pnpm run lint && pnpm run build
+
+> shadcnui@ lint /workspace/shadcn-ui
+> eslint --quiet ./src
+
+
+> shadcnui@ build /workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2584 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-C9jcuHvv.css   84.21 kB │ gzip:  18.38 kB
+dist/assets/index-BPCLJ18A.js   857.59 kB │ gzip: 254.97 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.54s
+$ pnpm run lint --fix
+
+
+> shadcnui@ lint /workspace/shadcn-ui
+> eslint --quiet ./src "--fix"
+
